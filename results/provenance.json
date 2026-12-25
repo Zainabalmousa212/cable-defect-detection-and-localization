@@ -10,5 +10,13 @@
   "code_cells_changed": 0,
   "saved_outputs_changed": 0,
   "table_precision": "Displayed values, rounded to four decimals in the source notebook; not the original full-precision runtime CSVs.",
-  "new_full_experiment_run": false
+  "new_full_experiment_run": false,
+  "presentation_update": {
+    "source_file": "DOC-20261206-WA0132.pptx",
+    "source_sha256": "2b38f2a8e656283467a9875e7ba57e9147c8eab95547f373961bd7b3fee601b7",
+    "slides": 13,
+    "public_format": "PDF exported from the user-designated replacement presentation",
+    "privacy_change": "Redacted identifier-based email rows in the manuscript screenshot on slide 10.",
+    "experimental_results_changed": false
+  }
 }
