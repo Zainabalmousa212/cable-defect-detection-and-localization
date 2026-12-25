@@ -1,0 +1,14 @@
+{
+  "source_notebook": "cable-defect-detection-and-localization (1)(1).ipynb",
+  "source_notebook_sha256": "b7291b41e39557ad97f184e6d5373bae637a3034fddddfa8801effc27bbab2c3",
+  "recorded_device": "cuda",
+  "public_copy_changes": [
+    "Removed student IDs from notebook cover.",
+    "Removed student IDs and identifier-based emails from public PDF copies; retained author names.",
+    "Extracted displayed tables and embedded PNG outputs; added repository documentation."
+  ],
+  "code_cells_changed": 0,
+  "saved_outputs_changed": 0,
+  "table_precision": "Displayed values, rounded to four decimals in the source notebook; not the original full-precision runtime CSVs.",
+  "new_full_experiment_run": false
+}

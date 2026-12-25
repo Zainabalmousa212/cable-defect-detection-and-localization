@@ -1,0 +1,13 @@
+Configuration,Metric,Observed,95% CI low,95% CI high
+Baseline,Image AUROC,0.9988,0.9953,1.0
+Baseline,F1,0.9737,0.9487,0.9933
+Baseline,IoU (+morphology),0.434,0.3769,0.4897
+CLAHE,Image AUROC,0.9994,0.9974,1.0
+CLAHE,F1,0.9865,0.9655,1.0
+CLAHE,IoU (+morphology),0.4278,0.3766,0.4797
+Gaussian,Image AUROC,0.9988,0.9947,1.0
+Gaussian,F1,0.9801,0.9548,1.0
+Gaussian,IoU (+morphology),0.4255,0.3702,0.4815
+CLAHE+Gaussian,Image AUROC,0.9994,0.9971,1.0
+CLAHE+Gaussian,F1,0.9867,0.9673,1.0
+CLAHE+Gaussian,IoU (+morphology),0.4097,0.3517,0.4667

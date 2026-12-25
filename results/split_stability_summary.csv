@@ -1,0 +1,5 @@
+Configuration,Image AUROC mean,Image AUROC std,Image AUROC min,Image AUROC max,Precision mean,Precision std,Precision min,Precision max,Recall mean,Recall std,Recall min,Recall max,F1 mean,F1 std,F1 min,F1 max,IoU (+morphology) mean,IoU (+morphology) std,IoU (+morphology) min,IoU (+morphology) max
+Baseline,0.9984,0.0007,0.9976,1.0,0.9882,0.0191,0.9487,1.0,0.9541,0.0338,0.8649,1.0,0.9702,0.0134,0.9275,0.9796,0.4258,0.0164,0.3847,0.4457
+CLAHE,0.9994,0.0003,0.9991,1.0,0.992,0.0108,0.9737,1.0,0.9547,0.043,0.8649,1.0,0.9724,0.0194,0.9275,0.9867,0.4122,0.0168,0.3755,0.4363
+Gaussian,0.9986,0.0006,0.9979,1.0,0.9879,0.0133,0.961,1.0,0.9419,0.0565,0.7838,1.0,0.9632,0.0275,0.8788,0.9933,0.4225,0.0147,0.3852,0.4429
+CLAHE+Gaussian,0.9992,0.0003,0.9988,0.9997,0.9914,0.0116,0.9733,1.0,0.9595,0.0488,0.8243,1.0,0.9743,0.0241,0.9037,0.9933,0.4124,0.0164,0.3695,0.4339

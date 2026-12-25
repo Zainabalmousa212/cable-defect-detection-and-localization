@@ -1,0 +1,10 @@
+Configuration,Metric,Observed difference vs Baseline,95% CI low,95% CI high,CI excludes 0
+CLAHE,Image AUROC,0.0006,-0.0012,0.0035,False
+CLAHE,F1,0.0128,-0.0137,0.0384,False
+CLAHE,IoU (+morphology),-0.0061,-0.0221,0.0123,False
+Gaussian,Image AUROC,0.0,-0.0024,0.0024,False
+Gaussian,F1,0.0064,-0.0133,0.031,False
+Gaussian,IoU (+morphology),-0.0085,-0.0195,0.0026,False
+CLAHE+Gaussian,Image AUROC,0.0006,-0.0012,0.0035,False
+CLAHE+Gaussian,F1,0.013,-0.0128,0.039,False
+CLAHE+Gaussian,IoU (+morphology),-0.0243,-0.0403,-0.0081,True
